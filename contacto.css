@@ -1,0 +1,157 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* HEADER FIJO */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #2e7d32;
+  z-index: 1000;
+  padding: 10px 30px;
+}
+
+h1{
+  font-size: 50px;
+  color: white;
+  
+}
+
+h3{
+  font-size: 30px;
+  color:black;
+}
+
+.contenedor-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo img {
+  height: 40px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 20px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.puntos-venta {
+  padding: 40px 30px;
+  background: url('imagenes/fondo-bosque.jpg') no-repeat center center;
+  background-size: cover;
+  color: white;
+  text-align: center;
+  background-color: #b2f986;
+}
+
+h2{
+    color:black;
+}
+.tabs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 30px;
+
+}
+
+.tabs button {
+  background-color: #2e7d32;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s;
+  width: 180px;
+  font-size: 20px;
+}
+
+.tabs button:hover {
+  background-color: #1b5e20;
+}
+
+.regiones > div {
+  display: none;
+  max-width: 600px;
+  margin: 0 auto;
+  background-color: rgba(0,0,0,0.6);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.region-activa {
+  display: block;
+}
+
+.puntos-venta img {
+  width: 100%;
+  max-width: 400px;
+  margin-top: 20px;
+  border-radius: 8px;
+}
+
+.tarjeta-departamento {
+  display: none;
+  max-width: 700px;
+  margin: 0 auto 40px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 0 20px rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+.region-activa {
+  display: block;
+}
+
+.tarjeta-contenido {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  font-size: 20px;
+}
+
+.tarjeta-contenido img {
+  width: 350px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.tarjeta-contenido .info {
+  flex: 1;
+}
+
+.tarjeta-contenido h2 {
+  color: #2e7d32;
+  margin-bottom: 10px;
+}
+
+.tarjeta-contenido p {
+  margin-bottom: 8px;
+  font-size: 1em;
+  color: #333;
+}
